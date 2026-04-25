@@ -18,3 +18,4 @@ An enterprise-grade Retrieval-Augmented Generation system that moves beyond stan
 
 ## 📦 Installation & Setup
 
+<img width="1901" height="976" alt="Neo4J Aura DB" src="https://github.com/user-attachments/assets/6d7e549d-bfc1-44a4-b320-fa9d123b68f2" />
